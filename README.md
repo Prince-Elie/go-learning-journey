@@ -15,9 +15,9 @@ Solutions are synced automatically from Exercism; everything below is generated.
 |---|---|
 | Learning exercises | `██░░░░░░░░░░░░░░░░░░ 3/30` |
 | Concepts unlocked | `██░░░░░░░░░░░░░░░░░░ 4/37` |
-| Practice exercises solved | **5** |
-| All exercises | `█░░░░░░░░░░░░░░░░░░░ 8/169` |
-| Last update | 2026-11-25 |
+| Practice exercises solved | **6** |
+| All exercises | `█░░░░░░░░░░░░░░░░░░░ 9/169` |
+| Last update | 2026-11-29 |
 
 ## Next up
 
@@ -33,11 +33,13 @@ Solutions are synced automatically from Exercism; everything below is generated.
 | 2 | [Basics](./concepts/basics.md) | 📘 [Gopher's Gorgeous Lasagna](./solutions/go/lasagna), 🛠️ [Leap](./solutions/go/leap), 🛠️ [Two Fer](./solutions/go/two-fer) |
 | 3 | [Booleans](./concepts/booleans.md) | 📘 [Annalyn's Infiltration](./solutions/go/annalyns-infiltration), 🛠️ [Raindrops](./solutions/go/raindrops) |
 | 4 | [Arithmetic Operators](./concepts/arithmetic-operators.md) | 📘 [Cars Assemble](./solutions/go/cars-assemble), 🛠️ [Difference of Squares](./solutions/go/difference-of-squares) |
+| 5 | [Floating-Point Numbers](./concepts/floating-point-numbers.md) | 🛠️ [Darts](./solutions/go/darts) |
 
 📘 learning exercise · 🛠️ practice exercise
 
 ## Journal
 
+- `2026-11-29` — Darts
 - `2026-11-25` — Difference of Squares
 - `2026-11-14` — Two Fer
 - `2026-11-14` — Leap
@@ -55,6 +57,7 @@ Solutions are synced automatically from Exercism; everything below is generated.
     └── go/
         ├── annalyns-infiltration/
         ├── cars-assemble/
+        ├── darts/
         ├── difference-of-squares/
         ├── hello-world/
         ├── lasagna/
