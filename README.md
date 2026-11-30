@@ -13,16 +13,17 @@ Solutions are synced automatically from Exercism; everything below is generated.
 
 | | |
 |---|---|
-| Learning exercises | `██░░░░░░░░░░░░░░░░░░ 3/30` |
-| Concepts unlocked | `██░░░░░░░░░░░░░░░░░░ 4/37` |
+| Learning exercises | `███░░░░░░░░░░░░░░░░░ 4/30` |
+| Concepts unlocked | `███░░░░░░░░░░░░░░░░░ 6/37` |
 | Practice exercises solved | **6** |
-| All exercises | `█░░░░░░░░░░░░░░░░░░░ 9/169` |
-| Last update | 2026-11-29 |
+| All exercises | `█░░░░░░░░░░░░░░░░░░░ 10/169` |
+| Last update | 2026-11-30 |
 
 ## Next up
 
-- 📘 **Welcome To Tech Palace!** — learning `strings`
+- 📘 **Party Robot** — learning `string-formatting`
 - 📘 **Weather Forecast** — learning `comments`
+- 📘 **Vehicle Purchase** — learning `comparison`
 - 🛠️ ISBN Verifier — practice
 
 ## Solutions by concept
@@ -32,13 +33,15 @@ Solutions are synced automatically from Exercism; everything below is generated.
 | 1 | [First steps](./concepts/_first-steps.md) | 🛠️ [Hello World](./solutions/go/hello-world) |
 | 2 | [Basics](./concepts/basics.md) | 📘 [Gopher's Gorgeous Lasagna](./solutions/go/lasagna), 🛠️ [Leap](./solutions/go/leap), 🛠️ [Two Fer](./solutions/go/two-fer) |
 | 3 | [Booleans](./concepts/booleans.md) | 📘 [Annalyn's Infiltration](./solutions/go/annalyns-infiltration), 🛠️ [Raindrops](./solutions/go/raindrops) |
-| 4 | [Arithmetic Operators](./concepts/arithmetic-operators.md) | 📘 [Cars Assemble](./solutions/go/cars-assemble), 🛠️ [Difference of Squares](./solutions/go/difference-of-squares) |
-| 5 | [Floating-Point Numbers](./concepts/floating-point-numbers.md) | 🛠️ [Darts](./solutions/go/darts) |
+| 4 | [Strings](./concepts/strings.md) | 📘 [Welcome To Tech Palace!](./solutions/go/welcome-to-tech-palace) |
+| 5 | [Arithmetic Operators](./concepts/arithmetic-operators.md) | 📘 [Cars Assemble](./solutions/go/cars-assemble), 🛠️ [Difference of Squares](./solutions/go/difference-of-squares) |
+| 6 | [Floating-Point Numbers](./concepts/floating-point-numbers.md) | 🛠️ [Darts](./solutions/go/darts) |
 
 📘 learning exercise · 🛠️ practice exercise
 
 ## Journal
 
+- `2026-11-30` — Welcome To Tech Palace!
 - `2026-11-29` — Darts
 - `2026-11-25` — Difference of Squares
 - `2026-11-14` — Two Fer
@@ -63,7 +66,8 @@ Solutions are synced automatically from Exercism; everything below is generated.
         ├── lasagna/
         ├── leap/
         ├── raindrops/
-        └── two-fer/
+        ├── two-fer/
+        └── welcome-to-tech-palace/
 ```
 
 ---
